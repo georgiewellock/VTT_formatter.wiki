@@ -8,7 +8,7 @@ Jupyter Notebooks can be run on a local machine (see below) or alternatively can
 
 * Head to the [Azure Notebooks website](https://notebooks.azure.com/#)
 
-* Select **sign in** from the top right hand corner and log in using your existing Microsoft credentials or create an account\
+* Select **sign in** from the top right hand corner and log in using your existing Microsoft credentials or create an account
 
 * Select **My Projects** from the top bar
 <br/>
@@ -45,7 +45,7 @@ Jupyter Notebooks can be run on a local machine (see below) or alternatively can
 <br/>
 <br/>
 
-* Name the notebook and select either `python 3.51 or `python 3.6`
+* Name the notebook and select either `python 3.5` or `python 3.6`
 <br/>
 <img src="https://github.com/georgiewellock/VTT_formatter/blob/master/figures/Azure6.png"/>
 <br/>
@@ -59,7 +59,8 @@ Jupyter Notebooks can be run on a local machine (see below) or alternatively can
 <br/>
 <br/>
 
-* Write the following in each cell, clicking run with each completed line
+* Write the following in each cell, where `filename =` the name of the `.vtt` file you uploaded previously. Click run following each completed line
+
 <br/>
 <img src="https://github.com/georgiewellock/VTT_formatter/blob/master/figures/Azure8.png"/>
 <br/>
@@ -81,12 +82,70 @@ Jupyter Notebooks can be run on a local machine (see below) or alternatively can
 <br/>
 
 ### Using Jupyter locally through Anaconda
-Jupyter Notebooks can be set up locally on an individual computer by installing [Anaconda](https://www.anaconda.com/distribution/#download-section) (for Windows select Python 3.7 version, 64-Bit Graphical Installer (546 MB)). 
-Once installed select Anaconda prompt from the windows menu.
-Create a conda environment by typing `conda create -n env_name` in the prompt where `env name` is the name of your python environment. 
-Install jupyter by typing `conda install jupyter` which will install the jupyter project.
-To access notebooks, type `jupyter notebook` into the prompt which will open a view of your files in your web browser where you can then choose to open and run a new Jupyter Notebook. 
+Jupyter Notebooks can be set up locally on an individual computer by installing [Anaconda](https://www.anaconda.com/distribution/#download-section) (for Windows select Python 3.7 version, 64-Bit Graphical Installer (662 MB)). Follow the instructions for the install keeping the default settings, this will install Anaconda on the `C:` drive. 
 
+* Once installed select Anaconda prompt from the windows menu.
+<br/>
+<img src="https://github.com/georgiewellock/VTT_formatter/blob/master/figures/Anaconda1.png"/>
+<br/>
+<br/>
+<br/>
+
+* Create a conda environment by typing `conda create -n env_name` in the prompt where `env name` is the name of your python environment. Type `y` when prompted.
+<br/>
+<img src="https://github.com/georgiewellock/VTT_formatter/blob/master/figures/Anaconda2.png"/>
+<br/>
+<br/>
+<br/>
+
+*Activate conda environment by typing `conda activate env_name`
+<br/>
+<img src="https://github.com/georgiewellock/VTT_formatter/blob/master/figures/Anaconda3.png"/>
+<br/>
+<br/>
+<br/>
+
+* Install jupyter by typing `conda install jupyter` which will install the jupyter project.
+<br/>
+<img src="https://github.com/georgiewellock/VTT_formatter/blob/master/figures/Anaconda4.png"/>
+<br/>
+<br/>
+<br/>
+
+* To access notebooks, type `jupyter notebook` into the prompt.
+<br/>
+<img src="https://github.com/georgiewellock/VTT_formatter/blob/master/figures/Anaconda5.png"/>
+<br/>
+<br/>
+<br/>
+
+* This will open a view of your files in your web browser where you can then navigate to a folder in which you wish to start a new notebook
+<br/>
+<img src="https://github.com/georgiewellock/VTT_formatter/blob/master/figures/Anaconda6.png"/>
+<br/>
+<br/>
+<br/>
+
+* Select `new` --> `python 3`
+<br/>
+<img src="https://github.com/georgiewellock/VTT_formatter/blob/master/figures/Anaconda7.png"/>
+<br/>
+<br/>
+<br/>
+
+* Run through the Jupyter notebook as described for Azure Notebooks however locally `filename = ` the full path to where the `.vtt` file is stored. 
+<br/>
+<img src="https://github.com/georgiewellock/VTT_formatter/blob/master/figures/Anaconda8.png"/>
+<br/>
+<br/>
+<br/>
+
+The generated `.txt` file will be in the same directory as the original `.vtt` file. 
+<br/>
+<img src="https://github.com/georgiewellock/VTT_formatter/blob/master/figures/Anaconda9.png"/>
+<br/>
+<br/>
+<br/>
 
  
 
