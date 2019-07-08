@@ -7,36 +7,60 @@ VTT_formatter is a python package that can be executed using python in the comma
 Jupyter Notebooks can be run on a local machine (see below) or alternatively can be run remotely using Microsoft's cloud platform Azure. Using [Azure Notebooks](https://notebooks.azure.com/#) allows you to access your notebooks from anywhere as they are stored on a remote server which you log into using your credentials.
 
 * Head to the [Azure Notebooks website](https://notebooks.azure.com/#)
+
+
 * Select **sign in** from the top right hand corner and log in using your existing Microsoft credentials or create an account
+
+
 * Select **My Projects** from the top bar
 <img src="https://github.com/georgiewellock/VTT_formatter/blob/master/figures/Azure1.png"/>
+
+
 
 * Select New Project
 <img src="https://github.com/georgiewellock/VTT_formatter/blob/master/figures/Azure2.png"/>
 
+
+
 * Define the project name and ID
 <img src="https://github.com/georgiewellock/VTT_formatter/blob/master/figures/Azure3.png"/>
+
+
 
 * Upload your WEBVTT transcript from your computer
 <img src="https://github.com/georgiewellock/VTT_formatter/blob/master/figures/Azure4.png"/>
 
+
+
 * Open a new Jupyter Notebook
 <img src="https://github.com/georgiewellock/VTT_formatter/blob/master/figures/Azure5.png"/>
+
+
 
 * Name the notebook and select either `python 3.51 or `python 3.6`
 <img src="https://github.com/georgiewellock/VTT_formatter/blob/master/figures/Azure6.png"/>
 
+
+
 * This should open a Jupyter Notebook which looks like
 <img src="https://github.com/georgiewellock/VTT_formatter/blob/master/figures/Azure7.png"/>
+
+
 
 * Write the following in each cell, clicking run with each completed line
 <img src="https://github.com/georgiewellock/VTT_formatter/blob/master/figures/Azure8.png"/>
 
+
+
 * This will run the code and create the reformatted `.txt` file in the folder
 <img src="https://github.com/georgiewellock/VTT_formatter/blob/master/figures/Azure9.png"/>
 
+
+
 * The reformatted `.txt` file can then be downloaded back onto your local machine.
 <img src="https://github.com/georgiewellock/VTT_formatter/blob/master/figures/Azure10.png"/>
+
+
 
 ### Using Jupyter locally through Anaconda
 Jupyter Notebooks can be set up locally on an individual computer by installing [Anaconda](https://www.anaconda.com/distribution/#download-section) (for Windows select Python 3.7 version, 64-Bit Graphical Installer (546 MB)). 
