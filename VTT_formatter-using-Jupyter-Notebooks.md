@@ -12,7 +12,9 @@ Jupyter Notebooks can be run on a local machine (see below) or alternatively can
 
 * Select **My Projects** from the top bar
 <img src="https://github.com/georgiewellock/VTT_formatter/blob/master/figures/Azure1.png"/>
-
+<br/>
+<br/>
+<br/>
 * Select New Project
 <img src="https://github.com/georgiewellock/VTT_formatter/blob/master/figures/Azure2.png"/>
 
